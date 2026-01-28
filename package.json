@@ -1,0 +1,13 @@
+{
+  "name": "standy",
+  "version": "1.0.0",
+  "main": "dist/index.cjs",
+  "module": "dist/index.mjs",
+  "sideEffects": false,
+  "scripts": {
+    "build": "tsup src/index.js --format cjs,esm --dts"
+  },
+  "peerDependencies": {
+    "react": ">=16.8"
+  }
+}
