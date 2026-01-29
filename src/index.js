@@ -1,2 +1,2 @@
-export { createStore } from "./store";
-export { useStore } from "./react";
+export { createStore } from "./store.js";
+export { useStore } from "./react.js";

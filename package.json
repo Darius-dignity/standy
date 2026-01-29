@@ -5,7 +5,7 @@
   "type": "module",
   "license": "MIT",
   "description": "Tiny simple global state manager for React",
-  "keywords": ["react", "next", "state", "store", "global", "standy"],
+  "keywords": ["react", "next", "state", "store", "global", "standy", "state manager"],
   "files": ["src"],
   "dependencies": {},
   "peerDependencies": {
