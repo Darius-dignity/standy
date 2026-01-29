@@ -101,14 +101,22 @@ function CountView() {
   const count = useStore(store, s => s.count);
   return <h2>Count: {count}</h2>;
 }
+
+export default CounterView;
 ```
 
 ## NameView Component
 ```js
+import React from "react";
+import { useStore } from "standy";
+import { store } from "./store.js";
+
 function NameView() {
-  const name = store.useStore(s => s.name);
+  const name = useStore(store, s => s.name);
   return <h2>Name: {name}</h2>;
 }
+
+export default NameView;
 ```
 
 - Components only re-render when the selected value changes.
@@ -137,6 +145,9 @@ import { useStore } from "standy";
 import { persistedStore } from "./persistedStore.js"
 
 function SetName() {
+
+  const name = useStore(persistedStore, s => s.name);
+
   return (
     <>
       <h1>Name is: {name}</h1>
@@ -164,7 +175,7 @@ Creates a store instance.
 - `persist` → Boolean (false by default)
 - `persistKey` → String (required when persist is true)
 
-Returns:
+### Returns:
 
 ```js
 {
